@@ -13,6 +13,9 @@
   width: 100%;
   left: 0;
   z-index: 1;
+  right: 0;
+  max-width: 1080px;
+  margin: 0 auto;
 }
 
 /* logotipo */
