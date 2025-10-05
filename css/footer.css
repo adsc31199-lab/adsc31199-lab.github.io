@@ -1,0 +1,34 @@
+/*Sección footer*/
+.seccion-footer {
+    background-color: #A6BBF7;
+    height: 110px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    color: #fff;
+}
+
+.seccion-footer__contenido {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.seccion-footer__separador {
+    height: 84px;
+    border: 2px solid #fff;
+    opacity: 1;
+    margin-right: 12px;
+}
+
+.seccion-footer>img {
+    height: 84px;
+}
+
+.seccion-footer__icon {
+    width: 20px;
+}
+
+.seccion-footer__link {
+    color: #fff;
+}

@@ -1,0 +1,117 @@
+/* conoceme */
+@import url("./font-cinzel.css");
+@import url("./font-poppins.css");
+
+body {
+  font-family: "Poppins";
+  max-width: 1080px;
+  margin: 0 auto;
+}
+
+/* seccion-conoceme */
+
+.vamos-a-conocernos {
+  margin-top: 160px;
+  height: 621px;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+
+.vamos-a-conocernos__contenido {
+  width: 390px;
+}
+
+.vamos-a-conocernos__titulo {
+  font-family: "Cinzel Decorative";
+  font-weight: 600;
+  color: #243463;
+  font-size: 55px;
+  line-height: 55px;
+}
+
+.vamos-a-conocernos__texto {
+  width: 390px;
+  font-size: 28px;
+  line-height: 38px;
+}
+
+.vamos-a-conocernos__imagen {
+  width: 320px;
+}
+
+/* seccion-cualidades */
+
+.seccion-cualidades {
+  display: flex;
+  justify-content: space-around;
+  margin-top: 55px;
+}
+
+.seccion-cualidades__item {
+  width: 220px;
+  text-align: center;
+}
+
+.seccion-cualidades__item img {
+  width: 120px;
+}
+
+.seccion-cualidades__item p {
+  text-align: left;
+  padding: 10px;
+}
+
+/* seccion-programas */
+
+.seccion-programas {
+  margin-top: 116px;
+}
+
+.seccion-programas__contenedor {
+  display: flex;
+}
+
+.seccion-programas__item {
+  width: 96px;
+  text-align: left;
+}
+
+.seccion-programas__item img {
+  width: 50px;
+  transition: transform 0.3s ease;
+}
+
+.seccion-programas__item img:hover  { 
+  transform: scale(1.1);
+}
+
+.seccion-programas__item p {
+  text-align: left;
+  padding: 10px;
+  font-size: 11px;
+}
+
+/*Sección contacto*/
+
+.seccion-contacto {
+  text-align: right;
+  margin-top: 70px;
+  margin-bottom: 70px;
+}
+
+.seccion-contacto__buttom {
+  padding: 5px 10px;
+  background-color: #A6BBF7;
+  border-radius: 2px;
+  border: 0;
+  font-size: 17px;
+  width: 183px;
+  height: 50px;
+  color: #fff;
+  font-size: 26px;
+}
+
+.seccion-contacto__buttom:hover {
+  background-color: #8CA6E0;
+}

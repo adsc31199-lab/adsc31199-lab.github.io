@@ -1,0 +1,101 @@
+/* industrial */
+@import url("./font-cinzel.css");
+@import url("./font-poppins.css");
+
+body {
+    font-family: "Poppins";
+    max-width: 1080px;
+    margin: 0 auto;
+}
+
+
+/* Sección principal  */
+.titulo {
+    font-family: "Cinzel Decorative";
+    font-weight: 600;
+    color: #243463;
+    font-size: 60px;
+    line-height: 60px;
+    margin-top: 176px;
+}
+
+.subtitulo {
+    font-size: 28px;
+}
+
+/* seccion slide */
+
+.swiper {
+    margin-top: 153px;
+    z-index: 0;
+}
+
+.swiper-pagination {
+    padding-top: 50px;
+    z-index: 0;
+}
+
+.swiper-pagination-bullet {
+    caret-color: transparent;
+    outline: none;
+}
+
+ /* seccion-proceso */
+
+.seccion-proceso {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 111px;
+}
+
+.seccion-proceso__imagen {
+    width: 267px;
+}
+
+.seccion-proceso__texto {
+    font-size: 16px;
+    width: 280px;
+}
+
+/* seccion mensaje */
+
+.seccion-mensaje {
+    font-size: 18px;
+    color: #000;
+    text-align: center;
+    width: 100%;
+    height: 300px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.seccion-mensaje__texto {
+    width: 674px;
+    font-size: 25px;
+    color: #1D3CA0;
+    font-weight: 600;
+}
+
+/*Sección contacto*/
+
+.seccion-contacto {
+  text-align: right;
+  margin-bottom: 70px;
+}
+
+.seccion-contacto__buttom {
+  padding: 5px 10px;
+  background-color: #A6BBF7;
+  border-radius: 2px;
+  border: 0;
+  font-size: 17px;
+  width: 183px;
+  height: 50px;
+  color: #fff;
+  font-size: 26px;
+}
+.seccion-contacto__buttom:hover {
+  background-color: #8CA6E0;
+}

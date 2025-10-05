@@ -1,0 +1,180 @@
+/*font family*/
+
+@import url("./font-cinzel.css");
+@import url("./font-poppins.css");
+
+body {
+  font-family: "Poppins";
+  max-width: 1080px;
+  margin: 0 auto;
+}
+
+/* titulo */
+.contenedor-titulo {
+  margin: auto;
+  display: flex;
+  justify-content: center;
+  margin-top: 180px;
+  margin-bottom: 70px;
+}
+
+.titulo {
+    font-family: "Cinzel Decorative";
+    color: #243463;
+    font-size: 88px;
+    line-height: 88px;
+    font-weight: 600;
+}
+
+
+/*Sección de Proyectos*/
+.seccion-proyectos {
+  padding-bottom: 50px;
+}
+
+.seccion-proyecto__tarjeta {
+  background-color: #fff;
+  box-shadow: 10px 10px 10px 5px rgba(0, 0, 0, 0.2);
+  padding: 20px;
+}
+
+.seccion-proyecto__contenedor-imagen {
+  width: 100%;
+  height: 280px;
+}
+
+.seccion-proyecto__imagen {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.seccion-proyecto__titulo {
+  font-size: 25px;
+  color: #1d3ca0;
+  font-family: "Cinzel Decorative";
+  font-weight: 600;
+}
+
+.swiper {
+  z-index: 0;
+  padding-top: 30px;
+}
+
+.swiper-slide {
+  width: 350px;
+  height: 350px;
+}
+
+.swiper-pagination {
+  padding-top: 200px;
+  z-index: 0;
+}
+
+.swiper-pagination-bullet {
+  caret-color: transparent;
+  outline: none;
+}
+
+/*Sección conoceme*/
+.seccion-conoceme {
+  width: 100%;
+  height: 608px;
+  background-color: #1d3ca0;
+  position: relative;
+  display: flex;
+  margin-top: 193px;
+}
+
+.seccion-conoceme__imagen {
+  width: 50%;
+}
+
+.seccion-conoceme__imagen>img {
+  height: 739px;
+  position: absolute;
+  bottom: 0;
+}
+
+.seccion-conoceme__contenido {
+  flex-grow: 1;
+  width: 600px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.seccion-conoceme__titulo {
+  font-size: 70px;
+  font-family: "Cinzel Decorative";
+  font-weight: 600;
+  color: #fff;
+}
+
+.seccion-conoceme__descripcion {
+  font-size: 19px;
+  color: #fff;
+}
+
+.seccion-conoceme__areas {
+  font-size: 34px;
+  color: #fff;
+  width: 380px;
+}
+
+.seccion-conoceme__buttom {
+  width: 140px;
+  height: 40px;
+  background-color: #A6BBF7;
+  color: #fff;
+  border-radius: 2px;
+  border: 0;
+  font-size: 17px;
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.seccion-conoceme__buttom:hover {
+  background-color: #8CA6E0;
+}
+
+/*Sección contacto*/
+.seccion-contacto {
+  font-size: 18px;
+  color: #000;
+  text-align: center;
+  width: 100%;
+  height: 576px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.seccion-contacto__texto {
+  width: 674px;
+  font-size: 20px;
+}
+
+.seccion-contacto div {
+  width: 674px;
+  text-align: right;
+  margin-top: 70px;
+}
+
+.seccion-contacto__buttom {
+  padding: 5px 10px;
+  background-color: #A6BBF7;
+  border-radius: 2px;
+  border: 0;
+  font-size: 17px;
+  width: 183px;
+  height: 50px;
+  color: #fff;
+  font-size: 26px;
+}
+
+.seccion-contacto__buttom:hover {
+  background-color: #8CA6E0;
+}

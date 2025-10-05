@@ -1,0 +1,33 @@
+/* Encabezado Principal */
+.encabezado-principal {
+  display: flex;
+  align-items: center;
+  padding-left: 50px;
+  padding-right: 50px;
+  padding-top: 25px;
+  padding-bottom: 25px;
+  justify-content: space-between;
+  background-color: #fff;
+  position: fixed;
+  top: 0;
+  width: 100%;
+  left: 0;
+  z-index: 1;
+}
+
+/* logotipo */
+.logotipo img {
+  width: 175px;
+}
+
+/* Menu */
+.lista-navegacion {
+  display: flex;
+  padding: 0;
+  margin: 0;
+}
+
+.enlace-navegacion {
+  font-size: 21px;
+  padding-left: 16px;
+}

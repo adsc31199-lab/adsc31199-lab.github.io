@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portafolio-contacto</title>
+    <link rel="shortcut icon" href="./img/favicon.ico" type="image/x-icon">
+    <link rel="icon" href="./img/favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="./css/reboot.css">
+    <link rel="stylesheet" href="./css/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="./css/contact.css">
+    <link rel="stylesheet" href="./css/header.css">
+    <link rel="stylesheet" href="./css/footer.css">
+    <link rel="stylesheet" href="./css/spinner.css">
+
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+    <script src="./js/contact.js"></script>
+</head>
+
+<body>
+
+    <!-- Encabezado Principal -->
+    <header class="encabezado-principal">
+        <div class="logotipo">
+            <a href="./"><img src="./img/logos/logo.png" alt="Logo"></a>
+        </div>
+        <!-- Menu -->
+        <nav>
+            <ul class="lista-navegacion">
+                <li><a href="./industrial.html" class="enlace-navegacion">Industrial</a></li>
+                <li><a href="./design.html" class="enlace-navegacion">D. Gráfico</a></li>
+                <li><a href="./illustration.html" class="enlace-navegacion">Ilustración</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Contenido Principal -->
+    <main>
+        <div class="seccion-contacto">
+            <!-- Seccion formulario -->
+            <section class="seccion-contacto_form">
+                <h1 class="seccion-contacto__titulo">CONTACTO</h1>
+                <form id="contact-form" class="seccion-formulario-contacto">
+                    <div class="seccion-formulario-contacto__grupo">
+                        <div>
+                            <img src="./img/contacto/persona.svg" alt="nombre">
+                            <label for="name">Nombre</label>
+                        </div>
+                        <input type="text" name="name" id="name">
+                    </div>
+                    <div class="seccion-formulario-contacto__grupo">
+                        <div>
+                            <img src="./img/contacto/sobre.svg" alt="correo">
+                            <label for="email">Correo</label>
+                        </div>
+                        <input type="email" name="email" id="email">
+                    </div>
+                    <div class="seccion-formulario-contacto__grupo">
+                        <div>
+                            <img src="./img/contacto/chat.svg" alt="mensaje">
+                            <label for="message">Mensaje</label>
+                        </div>
+                        <textarea name="message" id="message"></textarea>
+                    </div>
+                    <div class="seccion-formulario-contacto__grupo">
+                        <div></div>
+                        <button class="boton-formulario" type="submit">
+                            <div class="boton-formulario__enviar">Enviar</div>
+                            <div class="spinner"></div>
+                        </button>
+                    </div>
+                </form>
+            </section>
+            <!-- Seccion redes -->
+            <section class="seccion-contacto__links">
+                <p class="seccion-contacto__texto">La próxima gran idea empieza con una conversación.</p>
+                <address>
+                    <div>
+                        <a class="contacto__link"
+                            href="https://www.instagram.com/alexamila_suarez/?utm_source=ig_web_button_share_sheet">@Alexamilasuarez</a>
+                    </div>
+                    <div>
+                        <a class="contacto__link" href="https://w.app/nom1ac">+5841622816</a>
+                    </div>
+                    <div>
+                        <a class="contacto__link" href="mailto:adsc.3.11.99@gmail.com">adsc.3.11.99@gmail.com</a>
+                    </div>
+                </address>
+            </section>
+        </div>
+    </main>
+
+    <!-- Sección footer-->
+    <footer class="seccion-footer">
+        <img src="./img/logos/logo-white.png" alt="logo">
+        <div class="seccion-footer__contenido">
+            <hr class="seccion-footer__separador">
+            <address>
+                <div>
+                    <img class="seccion-footer__icon" src="./img/icons/instagram.svg" alt="instagram">
+                    <a class="seccion-footer__link"
+                        href="https://www.instagram.com/alexamila_suarez/?utm_source=ig_web_button_share_sheet">@Alexamilasuarez</a>
+                </div>
+                <div>
+                    <img class="seccion-footer__icon" src="./img/icons/whatsapp.svg" alt="wahtsapp">
+                    <a class="seccion-footer__link" href="https://w.app/nom1ac">+5841622816</a>
+                </div>
+                <div>
+                    <img class="seccion-footer__icon" src="./img/icons/envelope.svg" alt="correo">
+                    <a class="seccion-footer__link" href="mailto:adsc.3.11.99@gmail.com">adsc.3.11.99@gmail.com</a>
+                </div>
+            </address>
+        </div>
+    </footer>
+
+</body>
+
+
+</html>

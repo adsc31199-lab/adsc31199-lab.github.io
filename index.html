@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portafolio</title>
+    <link rel="shortcut icon" href="./img/favicon.ico" type="image/x-icon">
+    <link rel="icon" href="./img/favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="./css/reboot.css">
+    <link rel="stylesheet" href="./css/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="./css/index.css">
+    <link rel="stylesheet" href="./css/header.css">
+    <link rel="stylesheet" href="./css/footer.css">
+</head>
+
+<body>
+
+    <!-- Encabezado Principal -->
+    <header class="encabezado-principal">
+        <div class="logotipo">
+            <a href="./"><img src="./img/logos/logo.png" alt="Logo"></a>
+        </div>
+        <!-- Menu -->
+        <nav>
+            <ul class="lista-navegacion">
+                <li><a href="./industrial.html" class="enlace-navegacion">Industrial</a></li>
+                <li><a href="./design.html" class="enlace-navegacion">D. Gráfico</a></li>
+                <li><a href="./illustration.html" class="enlace-navegacion">Ilustración</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Contenido Principal -->
+    <main>
+
+        <!-- Principal -->
+        <section class="contenedor-titulo">
+            <h1 class="titulo">PORTAFOLIO</h1>
+        </section>
+
+        <!-- Sección de Proyectos-->
+        <section class="seccion-proyectos swiper">
+            <div class="swiper-wrapper">
+                <div class="seccion-proyecto__tarjeta swiper-slide">
+                    <div class="seccion-proyecto__contenedor-imagen">
+                        <img class="seccion-proyecto__imagen" src="./img/proyects/libro2.jpg" alt="Fotografía">
+                    </div>
+                    <p class="seccion-proyecto__titulo">Fotografía</p>
+                </div>
+                <div class="seccion-proyecto__tarjeta swiper-slide">
+                    <div class="seccion-proyecto__contenedor-imagen">
+                        <img class="seccion-proyecto__imagen" src="./img/proyects/tarjeta.png" alt="tarjeta">
+                    </div>
+                    <p class="seccion-proyecto__titulo">D. Gráfico</p>
+                </div>
+                <div class="seccion-proyecto__tarjeta swiper-slide">
+                    <div class="seccion-proyecto__contenedor-imagen">
+                        <img class="seccion-proyecto__imagen" src="./img/proyects/render1.png" alt="render1">
+                    </div>
+                    <p class="seccion-proyecto__titulo">Industrial</p>
+                </div>
+            </div>
+            <div class="swiper-pagination"></div>
+        </section>
+
+        <!-- Sección conoceme-->
+        <div class="seccion-conoceme">
+            <div class="seccion-conoceme__imagen">
+                <img src="./img/foto1.png" alt="">
+            </div>
+            <div class="seccion-conoceme__contenido">
+                <p class="seccion-conoceme__titulo">CONÓCEME...</p>
+                <P class="seccion-conoceme__descripcion">Diseñador apasionado por la creación en: Diseño Gráfico,
+                    industrial y dibujo experimental</P>
+                <P class="seccion-conoceme__areas">¿Quieres saber más sobre mis areas de trabajo?</P>
+                <a class="seccion-conoceme__buttom" href="./aboutme.html"> ver más...</a>
+            </div>
+        </div>
+
+        <!-- Sección contacto-->
+        <div class="seccion-contacto">
+            <p class="seccion-contacto__texto">
+                El diseño tiene el poder de transformar ideas en realidades visuales que
+                inspiran, conectan y generan
+                impacto. ¿Tienes una visión que necesita ser llevada a la vida? ¡Hablemos de cómo podemos lograrlo
+                juntos!
+            </p>
+            <div>
+                <a class="seccion-contacto__buttom" href="./contact.html">Contacto</a>
+            </div>
+        </div>
+
+    </main>
+
+    <!-- Sección footer-->
+    <footer class="seccion-footer">
+        <img src="./img/logos/logo-white.png" alt="logo">
+        <div class="seccion-footer__contenido">
+            <hr class="seccion-footer__separador">
+            <address>
+                <div>
+                    <img class="seccion-footer__icon" src="./img/icons/instagram.svg" alt="instagram">
+                    <a class="seccion-footer__link"
+                        href="https://www.instagram.com/alexamila_suarez/?utm_source=ig_web_button_share_sheet">@Alexamilasuarez</a>
+                </div>
+                <div>
+                    <img class="seccion-footer__icon" src="./img/icons/whatsapp.svg" alt="wahtsapp">
+                    <a class="seccion-footer__link" href="https://w.app/nom1ac">+5841622816</a>
+                </div>
+                <div>
+                    <img class="seccion-footer__icon" src="./img/icons/envelope.svg" alt="correo">
+                    <a class="seccion-footer__link" href="mailto:adsc.3.11.99@gmail.com">adsc.3.11.99@gmail.com</a>
+                </div>
+            </address>
+        </div>
+    </footer>
+
+    <script src="./scripts/swiper-bundle.min.js"></script>
+    <script>
+        var swiper = new Swiper(".seccion-proyectos", {
+            effect: "coverflow",
+            grabCursor: true,
+            centeredSlides: true,
+            slidesPerView: "auto",
+            initialSlide: 1,
+            coverflowEffect: {
+                rotate: 50,
+                stretch: 0,
+                depth: 100,
+                modifier: 1,
+                slideShadows: true,
+            },
+            pagination: {
+                el: ".swiper-pagination",
+                clickable: true
+            },
+        });
+    </script>
+</body>
+
+
+</html>

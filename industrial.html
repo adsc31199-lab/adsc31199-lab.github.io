@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portafolio - Industrial
+    </title>
+    <link rel="shortcut icon" href="./img/favicon.ico" type="image/x-icon">
+    <link rel="icon" href="./img/favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="./css/reboot.css">
+    <link rel="stylesheet" href="./css/bootstrap-grid.css">
+    <link rel="stylesheet" href="./css/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="./css/industrial.css">
+    <link rel="stylesheet" href="./css/header.css">
+    <link rel="stylesheet" href="./css/footer.css">
+</head>
+
+<body>
+
+    <!-- Encabezado Principal -->
+    <header class="encabezado-principal">
+        <div class="logotipo">
+            <a href="./"><img src="./img/logos/logo.png" alt="Logo"></a>
+        </div>
+        <!-- Menu -->
+        <nav>
+            <ul class="lista-navegacion">
+                <li><a href="./industrial.html" class="enlace-navegacion">Industrial</a></li>
+                <li><a href="./design.html" class="enlace-navegacion">D. Gráfico</a></li>
+                <li><a href="./illustration.html" class="enlace-navegacion">Ilustración</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+
+        <!-- Sección Principal -->
+        <section class="seccion-principal">
+            <div>
+                <h1 class="titulo">Industrial</h1>
+                <p class="subtitulo">Proyecto: Biblioteca
+                    <br>Escarabajo - Reúso Creativo
+                </p>
+            </div>
+            </section>
+            <!-- seccion slide -->
+            <section>
+            <div class="swiper mySwiper">
+                <div class="swiper-wrapper">
+                    <img class="swiper-slide" src="./img/industrial/boceto.jpg" alt="">
+                    <img class="swiper-slide" src="./img/industrial/boceto2.png" alt="">
+                    <img class="swiper-slide" src="./img/industrial/boceto3.png" alt="">
+                    <img class="swiper-slide" src="./img/industrial/boceto4.png" alt="">
+                    <img class="swiper-slide" src="./img/industrial/Render01.png" alt="">
+                    <img class="swiper-slide" src="./img/industrial/Render02.png" alt="">
+                    <img class="swiper-slide" src="./img/industrial/RenderFinal01.png" alt="">
+                    <img class="swiper-slide" src="./img/industrial/RenderFinal02.png" alt="">
+                </div>
+                <div class="swiper-pagination"></div>
+            </div>
+        </section>
+        <!-- seccion-proceso -->
+        <section class="seccion-proceso">
+            <div class="seccion-proceso__item">
+                <img class="seccion-proceso__imagen" src="./img/industrial/boceto2.png" alt="">
+                <p class="seccion-proceso__texto">Este proyecto explora el potencial del reúso creativo en la sociedad
+                    contemporánea, transformando un
+                    clásico Volkswagen Escarabajo en una funcional y estética biblioteca.</p>
+            </div>
+            <div class="seccion-proceso__item">
+                <img class="seccion-proceso__imagen" src="./img/industrial/ortogonales.png" alt="">
+                <p class="seccion-proceso__texto">El proceso de diseño se inició con una conceptualización a través de
+                    bocetos simples. A partir de
+                    esta exploración inicial, se procedió a la elaboración de vistas ortogonales detalladas</p>
+            </div>
+            <div class="seccion-proceso__item">
+                <img class="seccion-proceso__imagen" src="./img/industrial/despiece.png" alt="">
+                <p class="seccion-proceso__texto">La siguiente etapa consistió en el despiece técnico exhaustivo, donde
+                    cada componente del Escarabajo
+                    reutilizado y los nuevos elementos de la biblioteca fueron individualizados y acotados con sus
+                    medidas exactas.</p>
+            </div>
+        </section>
+
+        <!-- seccion mensaje -->
+
+        <section class="seccion-mensaje">
+            <p class="seccion-mensaje__texto"> El proyecto busca inspirar las oportunidades que el reuso ofrece para la
+                creación y diseño de objetos
+                únicos y sostenibles. </p>
+        </section>
+
+        <!-- Sección contacto-->
+        <div class="seccion-contacto">
+            <a class="seccion-contacto__buttom" href="./contact.html">Contacto</a>
+        </div>
+
+    </main>
+
+    <!-- Sección footer-->
+    <footer class="seccion-footer">
+        <img src="./img/logos/logo-white.png" alt="logo">
+        <div class="seccion-footer__contenido">
+            <hr class="seccion-footer__separador">
+            <address>
+                <div>
+                    <img class="seccion-footer__icon" src="./img/icons/instagram.svg" alt="instagram">
+                    <a class="seccion-footer__link"
+                        href="https://www.instagram.com/alexamila_suarez/?utm_source=ig_web_button_share_sheet">@Alexamilasuarez</a>
+                </div>
+                <div>
+                    <img class="seccion-footer__icon" src="./img/icons/whatsapp.svg" alt="wahtsapp">
+                    <a class="seccion-footer__link" href="https://w.app/nom1ac">+5841622816</a>
+                </div>
+                <div>
+                    <img class="seccion-footer__icon" src="./img/icons/envelope.svg" alt="correo">
+                    <a class="seccion-footer__link" href="mailto:adsc.3.11.99@gmail.com">adsc.3.11.99@gmail.com</a>
+                </div>
+            </address>
+        </div>
+    </footer>
+    <!-- Initialize Swiper -->
+    <script src="./scripts/swiper-bundle.min.js"></script>
+    <script>
+        var swiper = new Swiper(".mySwiper", {
+            slidesPerView: 3,
+            spaceBetween: 30,
+            pagination: {
+                el: ".swiper-pagination",
+                clickable: true,
+            },
+        });
+    </script>
+
+</body>
+
+
+</html

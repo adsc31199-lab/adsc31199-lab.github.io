@@ -1,0 +1,127 @@
+/* diseño grafico */
+@import url("./font-cinzel.css");
+@import url("./font-poppins.css");
+
+body {
+    font-family: "Poppins";
+    max-width: 1080px;
+    margin: 0 auto;
+}
+
+/* Sección principal  */
+.titulo {
+    font-family: "Cinzel Decorative";
+    font-weight: 600;
+    color: #243463;
+    font-size: 60px;
+    line-height: 60px;
+    margin-top: 176px;
+}
+.subtitulo {
+    font-size: 28px;
+}
+
+/* Seccion información */
+
+.seccion-informacion {
+    padding-left: 30px;
+    padding-right: 30px;
+    margin-top: 100px;
+}
+
+.seccion-informacion__gris {
+    display: flex;
+    justify-content: space-between;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.seccion-informacion__gris img {
+    width: 379px;
+}
+
+.seccion-informacion__gris p {
+    width: 276px;
+    text-align: left;
+}
+
+.seccion-informacion__color {
+    display: flex;
+    justify-content: space-between;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.seccion-informacion__color img {
+    width: 269px;
+}
+
+.seccion-informacion__color p {
+    width: 276px;
+    text-align: left;
+}
+
+.seccion-informacion__brado {
+    display: flex;
+    justify-content: space-between;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.seccion-informacion__brado img {
+    width: 188px;
+}
+
+.seccion-informacion__brado p {
+    width: 276px;
+    text-align: left;
+}
+
+.seccion-informacion__imagenes {
+    width: 50%;
+}
+
+/* seccion slider */
+
+.swiper {
+    margin-top: 153px;
+    height: 300px;
+}
+
+.swiper-slide {
+    height: 200px;
+}
+
+.swiper-pagination {
+    padding-top: 50px;
+    z-index: 0;
+}
+
+.swiper-pagination-bullet {
+    caret-color: transparent;
+    outline: none;
+}
+
+
+/*Sección contacto*/
+
+.seccion-contacto {
+    text-align: right;
+    margin-top: 70px;
+    margin-bottom: 70px;
+}
+
+.seccion-contacto__buttom {
+    padding: 5px 10px;
+    background-color: #A6BBF7;
+    border-radius: 2px;
+    border: 0;
+    font-size: 17px;
+    width: 183px;
+    height: 50px;
+    color: #fff;
+    font-size: 26px;
+}
+.seccion-contacto__buttom:hover {
+  background-color: #8CA6E0;
+}

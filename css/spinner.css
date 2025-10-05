@@ -1,0 +1,13 @@
+.spinner {
+  width: 20px;
+  height: 20px;
+  border: 5px solid #f3f3f3; /* Color base del círculo */
+  border-top: 5px solid #243463; /* Color del borde que girará */
+  border-radius: 50%; /* Hace que la forma sea circular */
+  animation: spin 1s linear infinite; /* Aplica la animación */
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); } /* Inicia la rotación en 0 grados */
+  100% { transform: rotate(360deg); } /* Gira 360 grados */
+}

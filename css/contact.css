@@ -1,0 +1,113 @@
+@import url("./font-cinzel.css");
+@import url("./font-poppins.css");
+
+body {
+  font-family: "Poppins";
+  max-width: 1080px;
+  margin: 0 auto;
+}
+
+.seccion-contacto {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 500px;
+  margin-top: 138px;
+
+}
+
+/* Seccion formulario */
+
+.seccion-contacto_form {
+  margin-top: 100px;
+  margin-bottom: 100px;
+  border: 3px solid #243463;
+  width: 482px;
+  height: 600px;
+  padding: 30px;
+  position: relative;
+}
+
+.seccion-contacto__titulo {
+  font-size: 60px;
+  font-weight: 600;
+  font-family: "Cinzel Decorative";
+  color: #243463;
+}
+
+.seccion-formulario-contacto {
+  position: absolute;
+  top: 30%;
+  left: 5%;
+  width: 500px;
+  text-align: right;
+}
+
+.seccion-formulario-contacto__grupo {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.seccion-formulario-contacto__grupo img {
+  width: 50px;
+  height: 50px;
+  margin-right: 10px;
+}
+
+.seccion-formulario-contacto__grupo label {
+  font-size: 30px;
+}
+
+.seccion-formulario-contacto__grupo input {
+  width: 300px;
+  height: 60px;
+  border: 3px solid #243463;
+  font-size: 20px;
+}
+
+.seccion-formulario-contacto__grupo textarea {
+  width: 300px;
+  height: 200px;
+  border: 3px solid #243463;
+  font-size: 20px;
+}
+
+.seccion-formulario-contacto > div > button {
+  cursor: pointer;
+  border: 3px solid #243463;
+  background-color: #fff;
+  padding: 10px;
+  font-size: 18px;
+  width: 133px;
+  display: flex;
+  justify-content: center;
+}
+
+.seccion-formulario-contacto button:hover {
+  background: #243463;
+  color: #fff;
+}
+
+/* Seccion redes */
+
+.seccion-contacto__links {
+  margin-top: 40%;
+  border: 3px solid #243463;
+  width: 482px;
+  height: 600px;
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  align-items: left;
+  justify-content: center;
+}
+
+.seccion-contacto__texto {
+  font-size: 30px;
+  color: #243463;
+}
+
+.contacto__link {
+  color: black;
+  font-size: 25px;
+}

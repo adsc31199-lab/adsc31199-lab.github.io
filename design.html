@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portafolio - D. Gráfico
+    </title>
+    <link rel="shortcut icon" href="./img/favicon.ico" type="image/x-icon">
+    <link rel="icon" href="./img/favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="./css/reboot.css">
+    <link rel="stylesheet" href="./css/bootstrap-grid.css">
+    <link rel="stylesheet" href="./css/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="./css/design.css">
+    <link rel="stylesheet" href="./css/header.css">
+    <link rel="stylesheet" href="./css/footer.css">
+</head>
+
+<body>
+    <!-- Encabezado Principal -->
+    <header class="encabezado-principal">
+        <div class="logotipo">
+            <a href="./"><img src="./img/logos/logo.png" alt="Logo"></a>
+        </div>
+        <!-- Menu -->
+        <nav>
+            <ul class="lista-navegacion">
+                <li><a href="./industrial.html" class="enlace-navegacion">Industrial</a></li>
+                <li><a href="./design.html" class="enlace-navegacion">D. Gráfico</a></li>
+                <li><a href="./illustration.html" class="enlace-navegacion">Ilustración</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+
+        <!-- Sección principal -->
+        <section class="seccion-principal">
+            <div>
+                <h1 class="titulo">D. Gráfico</h1>
+                <p class="subtitulo">Proyecto identidad visual
+                </p>
+            </div>
+        </section>
+        <!-- Seccion información -->
+        <section class="seccion-informacion">
+            <div class="seccion-informacion__gris">
+                <p>El logotipo se basa en la tipografía de la palabra "alexa", donde la letra "x" presenta una
+                    reinterpretación singular. </p>
+                <div class="seccion-informacion__imagenes"> <img src="./img/diseño g/gris.png" alt="">
+                </div>
+            </div>
+            <div class="seccion-informacion__color">
+                <p>La paleta de color azul, blanco y negro ofrece una base visual versátil,esta combinación minimalista.
+                </p>
+                <div class="seccion-informacion__imagenes"><img src="./img/diseño g/color.png" alt="">
+                </div>
+            </div>
+            <div class="seccion-informacion__brado">
+                <p>La elección de Brado Regular, una fuente serif, contribuyen a la legibilidad en cuerpos de texto y
+                    pueden influir en la percepción de la marca.</p>
+                <div class="seccion-informacion__imagenes"><img src="./img/diseño g/brado.png" alt="">
+                </div>
+            </div>
+        </section>
+        <!-- seccion slider -->
+        <div class="swiper mySwiper">
+            <div class="swiper-wrapper">
+                <img class="swiper-slide" src="./img/diseño g/positivo.png" alt="">
+                <img class="swiper-slide" src="./img/diseño g/negativo.png" alt="">
+                <img class="swiper-slide" src="./img/diseño g/textura.png" alt="">
+                <img class="swiper-slide" src="./img/diseño g/icono.png" alt="">
+                <img class="swiper-slide" src="./img/diseño g/paleta.png" alt="">
+                <img class="swiper-slide" src="./img/diseño g/tarjeta.png" alt="">
+                <img class="swiper-slide" src="./img/diseño g/grafico.png" alt="">
+                <img class="swiper-slide" src="./img/diseño g/sueter.png" alt="">
+            </div>
+            <div class="swiper-pagination"></div>
+        </div>
+        <!-- Sección contacto-->
+        <div class="seccion-contacto">
+            <a class="seccion-contacto__buttom" href="./contact.html">Contacto</a>
+        </div>
+
+    </main>
+
+    <!-- Sección footer-->
+    <footer class="seccion-footer">
+        <img src="./img/logos/logo-white.png" alt="logo">
+        <div class="seccion-footer__contenido">
+            <hr class="seccion-footer__separador">
+            <address>
+                <div>
+                    <img class="seccion-footer__icon" src="./img/icons/instagram.svg" alt="instagram">
+                    <a class="seccion-footer__link"
+                        href="https://www.instagram.com/alexamila_suarez/?utm_source=ig_web_button_share_sheet">@Alexamilasuarez</a>
+                </div>
+                <div>
+                    <img class="seccion-footer__icon" src="./img/icons/whatsapp.svg" alt="wahtsapp">
+                    <a class="seccion-footer__link" href="https://w.app/nom1ac">+5841622816</a>
+                </div>
+                <div>
+                    <img class="seccion-footer__icon" src="./img/icons/envelope.svg" alt="correo">
+                    <a class="seccion-footer__link" href="mailto:adsc.3.11.99@gmail.com">adsc.3.11.99@gmail.com</a>
+                </div>
+            </address>
+        </div>
+    </footer>
+    <!-- Initialize Swiper -->
+    <script src="./scripts/swiper-bundle.min.js"></script>
+    <script>
+        var swiper = new Swiper(".mySwiper", {
+            slidesPerView: 3,
+            spaceBetween: 30,
+            pagination: {
+                el: ".swiper-pagination",
+                clickable: true,
+            },
+        });
+    </script>
+
+</body>
+
+
+</html
